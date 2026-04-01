@@ -1,0 +1,110 @@
+{
+  "app_name": "Orvix",
+  "theme": "DARK",
+  "archetype": "5 (Jewel & Luxury)",
+  "design_philosophy": "Emotion First. A cinematic, moody, and expensive feel mixing high-end real estate aesthetics with functional booking utility. No generic SaaS elements. Pure obsidian blacks with gold as the sole kinetic trigger.",
+  "color_palette": {
+    "background_base": "#000000",
+    "background_surface": "#0A0A0A",
+    "background_elevated": "#121212",
+    "primary_gold": "#C9A227",
+    "primary_gold_hover": "#E5BE42",
+    "primary_gold_muted": "rgba(201, 162, 39, 0.15)",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border_subtle": "rgba(255, 255, 255, 0.1)",
+    "border_gold": "rgba(201, 162, 39, 0.3)",
+    "error": "#EF4444",
+    "success": "#10B981"
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "Outfit",
+    "strategies": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tighter",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-light tracking-tight",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "body": "text-base leading-relaxed text-zinc-300",
+      "overline": "text-xs uppercase tracking-[0.2em] text-[#C9A227]"
+    }
+  },
+  "layout_and_spacing": {
+    "container_padding": "p-6 md:p-12 lg:p-16",
+    "grid_system_marketing": "Bento Grid Mode A (Tetris). Asymmetry, Visual Tension. Wide gaps (gap-8 to gap-12).",
+    "grid_system_dashboard": "Bento Grid Mode B (Control Room). Density, Data Correlation. Tight gaps (gap-4 or gap-6).",
+    "border_radius": "rounded-none or max rounded-sm for a sharp, premium edge.",
+    "glassmorphism": "bg-black/60 backdrop-blur-2xl border-b border-white/10 backdrop-saturate-150"
+  },
+  "components": {
+    "buttons": "Flat, sharp edges. Primary: bg-[#C9A227] text-black hover:bg-[#E5BE42]. Secondary: bg-transparent border border-[#C9A227]/50 text-[#C9A227] hover:bg-[#C9A227]/10. Include data-testid.",
+    "inputs": "Shadcn based. bg-[#0A0A0A] border border-white/10 focus:border-[#C9A227] focus:ring-1 focus:ring-[#C9A227]/50. Sharp corners.",
+    "cards": "bg-[#0A0A0A] border border-white/5 hover:border-[#C9A227]/30 transition-colors duration-300. Use 1px subtle inner stroke.",
+    "navigation": "Sticky top glassmorphism nav with z-50. Minimal links, distinct 'Book Now' CTA.",
+    "charts": "Recharts. Line/Bar colors must strictly be #C9A227 or #FFFFFF. Tooltips must be dark #0A0A0A with gold borders.",
+    "modals": "Shadcn Dialog. bg-[#0A0A0A] border border-white/10. Backdrop blur heavy."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Text color shifts to Gold on hover. Interactive elements slightly lift (-translate-y-1) and get subtle shadow.",
+    "page_transitions": "Framer motion fade and slight slide-up (y: 20 to 0, opacity 0 to 1).",
+    "list_animations": "Staggered fade-in for nearby salons list."
+  },
+  "media_and_images": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/711bf1c8-e26c-4f98-b484-f49017677b9f/images/aedf65196cb5beda14d346e5596ca17e10451865e66b8e401bd172ac103540a1.png",
+      "description": "Abstract flowing liquid gold on pure black background"
+    },
+    "luxury_interior_1": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/711bf1c8-e26c-4f98-b484-f49017677b9f/images/616724c263fcf14eecc0b101c68f3bf4d148fe6da1bdc8be483652f10d105f33.png",
+      "description": "Modern minimalist luxury salon interior"
+    },
+    "salon_tools": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/711bf1c8-e26c-4f98-b484-f49017677b9f/images/8c851add5af6c3cb4673f4941f7a663b508f9be3b3630a4291ab3a367e4d4432.png",
+      "description": "Close up of high-end salon styling tools"
+    },
+    "texture_bg": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/711bf1c8-e26c-4f98-b484-f49017677b9f/images/62ab724d991e666a044e01b798ccaf7e47e69a7dc832db4da604722a20f15162.png",
+      "description": "Dark textured background with delicate gold dust"
+    },
+    "salon_placeholder_1": {
+      "url": "https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc3NDk3NDQyOHww&ixlib=rb-4.1.0&q=85",
+      "description": "Luxurious barber chairs and sinks in a dimly lit salon"
+    },
+    "stylist_placeholder": {
+      "url": "https://images.pexels.com/photos/3993445/pexels-photo-3993445.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Expert stylist cutting client's wet hair in a stylish salon setting"
+    }
+  },
+  "pages_and_views": {
+    "landing_page": "High impact. Use hero_background with dark overlay (bg-black/50). Bold H1 centered. Sticky nav. Emphasize the 'Find nearby luxury salons' value prop.",
+    "customer_dashboard": "Split layout. Left: Google Maps integration (dark mode map style). Right: Scrollable list of nearby salons in Bento grid mode. Dense but clear.",
+    "salon_details": "Immersive view. Use luxury_interior_1 as banner. Services listed with sharp grid borders. Ratings shown with minimal gold stars.",
+    "booking_flow": "Step-by-step wizard. Clean, distraction-free. Select 25-min slots. Display summary: Price, 10% platform fee + GST, ₹100 non-refundable deduction clearly.",
+    "owner_dashboard": "Control Room Grid. Deep black background. Metrics cards with 1px border. Charts (Income, Bookings) using Recharts in Gold/White. Include Service Management tabs."
+  },
+  "libraries_and_tools": [
+    "react-router-dom",
+    "lucide-react",
+    "framer-motion",
+    "recharts",
+    "date-fns",
+    "clsx",
+    "tailwind-merge",
+    "@react-google-maps/api"
+  ],
+  "accessibility_and_testing": {
+    "contrast": "Ensure white text on #000000 meets APCA standards. Gold (#C9A227) on black is strictly used for large text or borders.",
+    "testing_attributes": "All interactive elements MUST include data-testid (e.g., data-testid='login-button', data-testid='book-slot-btn')"
+  },
+  "instructions_to_main_agent": [
+    "Follow this exact color palette: Black (#000000), White (#FFFFFF), Gold (#C9A227). Do NOT introduce unapproved colors like teal or purple.",
+    "Install and use 'Cormorant Garamond' (headings) and 'Outfit' (body) from Google Fonts.",
+    "For marketing sections, use raw HTML/Tailwind to allow asymmetry. For dashboards, heavily customize Shadcn.",
+    "Use framer-motion for smooth list rendering and transitions.",
+    "Ensure the booking flow enforces the Rs 100 non-refundable logic and 10% platform fee calculations.",
+    "For all charts, use Recharts with Gold/White strokes, no generic blue/green.",
+    "Include data-testid on all buttons, links, and forms for testing. Kebab-case, role-based.",
+    "Use standard dark mode maps styling for Google Maps integrations.",
+    "Ensure all user flows (auth, booking, dashboard, refunds, reviews) are wired up smoothly.",
+    "Remember to stick to javascript (.js, .jsx) as instructed, no typescript (.ts, .tsx)."
+  ]
+}
